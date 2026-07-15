@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varun Gummadi | DevOps-Focused Junior Software Engineer</title>
+<meta name="description" content="Portfolio of Varun Gummadi — DevOps-focused Junior Software Engineer experienced in CI/CD, Docker, Kubernetes, Jenkins, and customer escalation management.">
+<meta name="keywords" content="Varun Gummadi, DevOps Engineer, Software Engineer, CI/CD, Docker, Kubernetes, Jenkins, Portfolio">
+<meta name="author" content="Varun Gummadi">
+<meta name="theme-color" content="#0f172a">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Varun Gummadi | DevOps-Focused Junior Software Engineer">
+<meta property="og:description" content="CI/CD pipelines, Docker, Kubernetes, Jenkins — and a track record in escalation management and team mentoring.">
+<meta property="og:type" content="website">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="no-scroll">
+
+<!-- ================= LOADING SCREEN ================= -->
+<div id="loading-screen" aria-hidden="true">
+  <div class="loader-pipeline">
+    <span class="loader-dot"></span><span class="loader-dot"></span><span class="loader-dot"></span>
+  </div>
+  <p class="loader-text">BUILDING PORTFOLIO...</p>
+</div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div id="scroll-progress"></div>
+
+<!-- ================= CUSTOM CURSOR ================= -->
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<!-- ================= BACKGROUND LAYERS ================= -->
+<canvas id="bg-canvas"></canvas>
+<div class="bg-noise"></div>
+<div class="mouse-glow"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">Varun<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="hero-eyebrow"><span class="status-dot"></span> Available for opportunities</div>
+        <h1 class="hero-name">Varun Gummadi</h1>
+        <p class="hero-role">I'm a <span id="typing-text"></span><span class="cursor-blink"></span></p>
+        <p class="hero-desc">DevOps-focused engineer with hands-on experience in CI/CD pipelines, Docker, Kubernetes, and Jenkins — paired with a strong background in customer support and escalation management.</p>
+        <div class="hero-actions">
+          <a href="assets/resume.pdf" download class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-socials" aria-label="Social media links">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.36-3.37-1.36-.46-1.19-1.11-1.51-1.11-1.51-.91-.63.07-.62.07-.62 1 .07 1.53 1.04 1.53 1.04.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM7 8.48H3V21h4V8.48Zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-3.96 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.68-2.91V8.48Z" fill="currentColor"/></svg>
+          </a>
+          <a href="mailto:varungummadi5@gmail.com" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6Zm2 0 8 6 8-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="tel:+9163629649572" class="social-icon" aria-label="Phone">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit-ring r1"></div>
+        <div class="orbit-ring r2"></div>
+        <div class="pipeline-node n1"><span class="dot"></span> git push</div>
+        <div class="pipeline-node n2"><span class="dot"></span> build passed</div>
+        <div class="pipeline-node n3"><span class="dot"></span> deployed ✓</div>
+        <div class="profile-frame">
+          <img src="images/profile.jpg" alt="Portrait of Varun Gummadi" loading="eager">
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-mouse"></div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <span class="eyebrow">About Me</span>
+      <h2 class="section-title">Get to know me <span>better</span></h2>
+      <p class="section-subtitle">A quick look at my background, education, and what drives the way I work.</p>
+
+      <div class="about-grid">
+        <div>
+          <div class="about-card glass-card reveal">
+            <p class="about-bio">I'm Varun Gummadi, a DevOps-focused Junior Software Engineer based in India. I bring hands-on experience with CI/CD pipelines, Docker, Kubernetes, and Jenkins, combined with a strong foundation in customer support and escalation management built over more than a year in a live-support environment.</p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="label">Email</span>
+                <span class="value">varungummadi5@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <span class="label">Phone</span>
+                <span class="value">+91 63629649572</span>
+              </div>
+              <div class="info-item">
+                <span class="label">Location</span>
+                <span class="value">Karnataka, India</span>
+              </div>
+              <div class="info-item">
+                <span class="label">Status</span>
+                <span class="value">Open to opportunities</span>
+              </div>
+            </div>
+
+            <div class="counters">
+              <div class="counter-card glass-card">
+                <div class="counter-num" data-target="1" data-suffix="+">0</div>
+                <div class="counter-label">Years Experience</div>
+              </div>
+              <div class="counter-card glass-card">
+                <div class="counter-num" data-target="2" data-suffix="">0</div>
+                <div class="counter-label">Roles Held</div>
+              </div>
+              <div class="counter-card glass-card">
+                <div class="counter-num" data-target="7" data-suffix="+">0</div>
+                <div class="counter-label">Core Skills</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="objective-box glass-card reveal reveal-delay-1">
+            <p>Aiming to grow as a DevOps engineer by applying my hands-on training in CI/CD, containerization, and orchestration, while carrying forward the process-improvement and mentoring mindset I built in customer support.</p>
+          </div>
+
+          <div class="glass-card reveal reveal-delay-2" style="padding: 28px;">
+            <h3 style="font-family: var(--font-display); font-size: 20px; margin-bottom: 20px;">Education Snapshot</h3>
+            <div style="display:flex; flex-direction:column; gap:16px;">
+              <div style="display:flex; justify-content:space-between; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--border-glass);">
+                <div>
+                  <strong style="font-size:14.5px;">B.E. — Electrical &amp; Electronics</strong>
+                  <p style="color:var(--text-muted); font-size:13px; margin-top:4px;">Ballari Institute of Technology &amp; Management, VTU</p>
+                </div>
+                <span style="font-family:var(--font-mono); color:var(--accent-sky); font-size:13px; white-space:nowrap;">2022</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--border-glass);">
+                <div>
+                  <strong style="font-size:14.5px;">Pre-University Course</strong>
+                  <p style="color:var(--text-muted); font-size:13px; margin-top:4px;">Ballari Independent PU College</p>
+                </div>
+                <span style="font-family:var(--font-mono); color:var(--accent-sky); font-size:13px; white-space:nowrap;">2018</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; gap:12px;">
+                <div>
+                  <strong style="font-size:14.5px;">S.S.L.C.</strong>
+                  <p style="color:var(--text-muted); font-size:13px; margin-top:4px;">Sri Vishveshvaraiah High School</p>
+                </div>
+                <span style="font-family:var(--font-mono); color:var(--accent-sky); font-size:13px; white-space:nowrap;">2016</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <span class="eyebrow">What I Work With</span>
+      <h2 class="section-title">Skills &amp; <span>Tools</span></h2>
+      <p class="section-subtitle">A breakdown of my technical and professional skill set, grouped by category.</p>
+
+      <div class="skills-tabs" role="tablist">
+        <button class="skills-tab active" data-category="devops">DevOps</button>
+        <button class="skills-tab" data-category="dev">Development</button>
+        <button class="skills-tab" data-category="tools">Tools &amp; Practices</button>
+        <button class="skills-tab" data-category="soft">Soft Skills</button>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category active" data-category="devops">
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">⚙️</span> CI/CD (Jenkins)</div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="80"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">🐳</span> Docker</div>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="78"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">☸️</span> Kubernetes</div>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="70"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">📊</span> Prometheus &amp; Grafana</div>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="65"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-category="dev">
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">🌱</span> Spring Boot</div>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="70"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">⚛️</span> React</div>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="65"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">🔧</span> Git &amp; GitHub</div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="75"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-category="tools">
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">🩺</span> Technical Troubleshooting</div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="85"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">📈</span> Escalation Management</div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="88"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">📝</span> Process Improvement &amp; Docs</div>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="82"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-category="soft">
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">🎓</span> Training &amp; Mentoring</div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="85"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">💬</span> Customer &amp; Live Chat Support</div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="90"></div></div>
+          </div>
+          <div class="skill-card glass-card">
+            <div class="skill-top">
+              <div class="skill-name"><span class="skill-icon">🤝</span> Cross-Functional Coordination</div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-percent="80"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section-padding">
+    <div class="container">
+      <span class="eyebrow">Career Path</span>
+      <h2 class="section-title">Work <span>Experience</span></h2>
+      <p class="section-subtitle">My professional journey across engineering and customer support.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">May 2026 — Present</span>
+            <h3 class="timeline-role">Junior Software Engineer Intern</h3>
+            <p class="timeline-org">Hourly Recruit</p>
+            <ul class="timeline-list">
+              <li>Underwent training in DevOps practices and tools.</li>
+              <li>Gained exposure to CI/CD workflows, Git, Docker, Jenkins, and Kubernetes.</li>
+              <li>Completed an Employee Management System project (Spring Boot + React).</li>
+              <li>Built a CI/CD pipeline using Jenkins and containerized the app with Docker, pushing images to Docker Hub.</li>
+              <li>Deployed the application on Kubernetes with monitoring and alerting via Prometheus and Grafana.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">Feb 2025 — March 2026</span>
+            <h3 class="timeline-role">E-support Officer</h3>
+            <p class="timeline-org">Intouch CX</p>
+            <ul class="timeline-list">
+              <li>Led live chat support and resolved customer issues using internal case and escalation processes.</li>
+              <li>Managed the escalation queue for complex and high-urgency cases, ensuring timely resolution.</li>
+              <li>Diagnosed and resolved technical incidents; guided agents on troubleshooting and escalation best practices.</li>
+              <li>Trained and mentored support agents to improve response quality and customer satisfaction.</li>
+              <li>Maintained accurate records and daily operational reports to track performance and trends.</li>
+              <li>Coordinated with cross-functional teams to improve workflows and customer support outcomes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <span class="eyebrow">Selected Work</span>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <p class="section-subtitle">Projects that reflect my hands-on DevOps and development training.</p>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="devops">DevOps</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card glass-card" data-tags="devops fullstack">
+          <div class="project-img-wrap">
+            <img src="images/project1.svg" alt="Employee Management System project diagram" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tags">
+                <span>Spring Boot</span><span>React</span><span>Jenkins</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Employee Management System</h3>
+            <p class="project-desc">A full-stack employee management application built during DevOps training, covering the full path from code to a monitored deployment.</p>
+            <ul class="project-features">
+              <li>CI/CD pipeline automated with Jenkins</li>
+              <li>Containerized with Docker, images pushed to Docker Hub</li>
+              <li>Deployed on Kubernetes</li>
+              <li>Monitoring and alerting with Prometheus and Grafana</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass-card" data-tags="devops">
+          <div class="project-img-wrap">
+            <img src="images/project2.svg" alt="CI/CD pipeline automation placeholder graphic" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tags">
+                <span>Docker</span><span>Kubernetes</span><span>Grafana</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Your Next Project</h3>
+            <p class="project-desc">This slot is ready for your next build — swap in the image, description, and links once it's live.</p>
+            <ul class="project-features">
+              <li>Add feature one</li>
+              <li>Add feature two</li>
+              <li>Add feature three</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="section-padding">
+    <div class="container">
+      <span class="eyebrow">Academic Background</span>
+      <h2 class="section-title">Education</h2>
+      <p class="section-subtitle">My formal education timeline.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2022</span>
+            <h3 class="timeline-role">Bachelor of Engineering — Electrical &amp; Electronics</h3>
+            <p class="timeline-org">Ballari Institute of Technology and Management · VTU</p>
+            <ul class="timeline-list">
+              <li>CGPA: 6.79</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2018</span>
+            <h3 class="timeline-role">Pre-University Course (P.U.C.)</h3>
+            <p class="timeline-org">Ballari Independent PU College · Karnataka Pre-University Board</p>
+            <ul class="timeline-list">
+              <li>Aggregate: 70%</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2016</span>
+            <h3 class="timeline-role">Secondary School Leaving Certificate (S.S.L.C.)</h3>
+            <p class="timeline-org">Sri Vishveshvaraiah High School · Karnataka State Board</p>
+            <ul class="timeline-list">
+              <li>Aggregate: 90%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATIONS ================= -->
+  <section id="certifications" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <span class="eyebrow">Credentials</span>
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-subtitle">No certifications were listed on the resume — these are placeholder slots ready to be filled in.</p>
+
+      <div class="certs-grid">
+        <div class="cert-card glass-card">
+          <div class="cert-icon">🏅</div>
+          <div>
+            <h3 class="cert-title">Add Certification Name</h3>
+            <p class="cert-issuer">Issuing Organization</p>
+            <span class="cert-date">Add Date</span>
+          </div>
+        </div>
+        <div class="cert-card glass-card">
+          <div class="cert-icon">📜</div>
+          <div>
+            <h3 class="cert-title">Add Certification Name</h3>
+            <p class="cert-issuer">Issuing Organization</p>
+            <span class="cert-date">Add Date</span>
+          </div>
+        </div>
+        <div class="cert-card glass-card">
+          <div class="cert-icon">🎖️</div>
+          <div>
+            <h3 class="cert-title">Add Certification Name</h3>
+            <p class="cert-issuer">Issuing Organization</p>
+            <span class="cert-date">Add Date</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS ================= -->
+  <section id="achievements" class="section-padding">
+    <div class="container">
+      <span class="eyebrow">Highlights</span>
+      <h2 class="section-title">Achievements</h2>
+      <p class="section-subtitle">Career highlights drawn from my experience so far.</p>
+
+      <div class="achieve-grid">
+        <div class="achieve-card glass-card reveal">
+          <div class="achieve-icon">🚀</div>
+          <h3 class="achieve-title">End-to-End Pipeline Delivery</h3>
+          <p class="achieve-desc">Built and deployed a monitored CI/CD pipeline from code to Kubernetes during DevOps training.</p>
+        </div>
+        <div class="achieve-card glass-card reveal reveal-delay-1">
+          <div class="achieve-icon">🧭</div>
+          <h3 class="achieve-title">Escalation Ownership</h3>
+          <p class="achieve-desc">Managed a high-urgency escalation queue, ensuring timely resolution of complex customer cases.</p>
+        </div>
+        <div class="achieve-card glass-card reveal reveal-delay-2">
+          <div class="achieve-icon">👥</div>
+          <h3 class="achieve-title">Mentored Support Agents</h3>
+          <p class="achieve-desc">Trained fellow agents on troubleshooting and escalation best practices, raising response quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESUME ================= -->
+  <section id="resume" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="resume-cta glass-card reveal">
+        <h3>Want the full picture?</h3>
+        <p>Download my complete resume for a detailed look at my experience, education, and skills.</p>
+        <a href="assets/resume.pdf" download class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <span class="eyebrow">Get In Touch</span>
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+      <p class="section-subtitle">Have an opportunity or question? I'd love to hear from you.</p>
+
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info-card glass-card reveal">
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div>
+                <span class="label">Email</span><br>
+                <span class="value">varungummadi5@gmail.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div>
+                <span class="label">Phone</span><br>
+                <span class="value">+91 63629649572</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <span class="label">Location</span><br>
+                <span class="value">Karnataka, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-placeholder reveal reveal-delay-1">
+            <span>🗺️</span>
+            <span>Map placeholder — embed Google Maps here</span>
+          </div>
+        </div>
+
+        <div class="contact-form glass-card reveal reveal-delay-1">
+          <div class="form-success" id="form-success">✓ Message sent successfully. I'll get back to you soon!</div>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+                <span class="form-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                <span class="form-error"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me a bit about your opportunity or question..." required></textarea>
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">Varun<span>.</span></a>
+        <p>DevOps-focused Junior Software Engineer building reliable pipelines and better support experiences, one deploy at a time.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.36-3.37-1.36-.46-1.19-1.11-1.51-1.11-1.51-.91-.63.07-.62.07-.62 1 .07 1.53 1.04 1.53 1.04.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM7 8.48H3V21h4V8.48Zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-3.96 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.68-2.91V8.48Z" fill="currentColor"/></svg>
+          </a>
+          <a href="mailto:varungummadi5@gmail.com" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6Zm2 0 8 6 8-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">More</h4>
+        <div class="footer-links">
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+          <a href="assets/resume.pdf" download>Resume</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year"></span> Varun Gummadi. All rights reserved.</span>
+      <span class="footer-thanks">Thanks for stopping by ✦</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= BACK TO TOP ================= -->
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5m0 0l-7 7m7-7l7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
